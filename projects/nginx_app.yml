@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/SayantanBar/argocd_project.git
     targetRevision: main # Branch to watch
-    path: online_shop # Path in repo with manifests
+    path: projects # Path in repo with manifests
   destination:
     server: https://kubernetes.default.svc # Target cluster, run `argocd cluster list` to see
     namespace: frontend # Namespace inside that cluster
