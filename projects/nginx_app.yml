@@ -9,6 +9,8 @@ spec:
     repoURL: https://github.com/SayantanBar/argocd_project.git
     targetRevision: main # Branch to watch
     path: projects # Path in repo with manifests
+    directory:
+      exclude: '{project.yml,nginx_app.yml}'
   destination:
     server: https://kubernetes.default.svc # Target cluster, run `argocd cluster list` to see
     namespace: frontend # Namespace inside that cluster
